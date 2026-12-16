@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peekymac",
+  "version": "1.1.0",
+  "description": "Ask about your AI limits, coding agent sessions, Mac security and more, read locally from the PeekyMac app on your Mac.",
+  "author": {
+    "name": "League Softwares",
+    "url": "https://peekymac.app"
+  },
+  "homepage": "https://peekymac.app/help/ai-agents#agents-claude-extension",
+  "repository": "https://github.com/prablabs/peekymac-claude",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "claude code",
+    "usage limits",
+    "sessions",
+    "mac",
+    "security"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PeekyMac",
+        "shortDescription": "Your AI limits, agent sessions and Mac security, read locally from PeekyMac.",
+        "longDescription": "A small, local, read-only MCP server for the PeekyMac menu bar app. Ask how much of your Codex or Claude Code limit is left, whether a session is waiting for you and what it wants, whether there is room to start a big task, what changed in your Mac's security, why your Mac won't sleep, and what you used today. It reads two files PeekyMac keeps on your Mac, never writes files, never runs programs and never connects to the network.",
+        "developerName": "League Softwares",
+        "category": "Developer tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://peekymac.app",
+        "privacyPolicyURL": "https://peekymac.app/privacy",
+        "termsOfServiceURL": "https://peekymac.app/terms",
+        "defaultPrompt": "How much of my Codex limit is left, and is any session waiting for me?",
+        "brandColor": "#F2A93B",
+        "composerIcon": ".claude-plugin/icon.png",
+        "logo": ".claude-plugin/icon.png"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
-# PeekyMac for Claude
+# PeekyMac for Claude and Codex
 
-Ask Claude about your AI limits, your coding agent sessions, your Mac's security and more. This plugin gives Claude a small, local, read-only MCP server that reads what the [PeekyMac](https://peekymac.app) menu bar app already shows on your Mac.
+Ask Claude or Codex about your AI limits, your coding agent sessions, your Mac's security and more. This plugin gives Claude or Codex a small, local, read-only MCP server that reads what the [PeekyMac](https://peekymac.app) menu bar app already shows on your Mac.
 
 ## Tools
 
@@ -21,6 +21,27 @@ Try asking: "How much of my Claude Code limit is left?", "Is any session waiting
 
 For Claude Desktop, download the extension from https://peekymac.app/help/ai-agents#agents-claude-extension and open it.
 
+### Codex
+
+In the Codex CLI or the ChatGPT desktop app:
+
+```sh
+codex plugin marketplace add prablabs/peekymac-claude
+codex plugin add peekymac@peekymac
+```
+
+Or open Plugins (`/plugins` in the CLI), choose the PeekyMac marketplace and install PeekyMac. Restart the ChatGPT desktop app after installing.
+
+The Codex IDE extension does not load plugins. Add the server to `~/.codex/config.toml` instead, with the path to this repository's `server/index.js`:
+
+```toml
+[mcp_servers.peekymac]
+command = "node"
+args = ["/path/to/peekymac-claude/server/index.js"]
+```
+
+or run `codex mcp add peekymac -- node /path/to/peekymac-claude/server/index.js`.
+
 ## Privacy
 
 Read-only and local. The server reads two files PeekyMac keeps in `~/Library/Application Support/Peeky/`:
@@ -28,11 +49,11 @@ Read-only and local. The server reads two files PeekyMac keeps in `~/Library/App
 - `status.tsv`: your limits and session list.
 - `claude.json`: only the groups you turn on in PeekyMac's agent hub, Settings > Share with Claude. "What a waiting session is asking" is on by default; security findings, what keeps the Mac awake and today's usage are off until you turn them on. Full file paths are off by default too.
 
-It never writes files, runs programs or connects to the network. Answers you ask for are sent to Claude like anything else in your conversation. PeekyMac's privacy policy: https://peekymac.app/privacy
+It never writes files, runs programs or connects to the network. Answers you ask for are sent to Claude or Codex like anything else in your conversation. PeekyMac's privacy policy: https://peekymac.app/privacy
 
 ## Requirements
 
-macOS and Node.js 18 or later (Claude Code users usually have it). Tests: `node test/run.js`.
+macOS and Node.js 18 or later. Tests: `node test/run.js`.
 
 ## License
 
