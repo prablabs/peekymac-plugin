@@ -1,0 +1,15 @@
+{
+  "name": "peekymac-claude",
+  "owner": {
+    "name": "League Softwares",
+    "url": "https://peekymac.app"
+  },
+  "plugins": [
+    {
+      "name": "peekymac",
+      "source": "./",
+      "description": "Ask Claude about your AI limits, coding agent sessions, Mac security and more, read locally from the PeekyMac app."
+    }
+  ],
+  "description": "PeekyMac for Claude: your AI limits, sessions and Mac security, read locally from the PeekyMac app."
+}

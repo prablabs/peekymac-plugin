@@ -1,0 +1,24 @@
+{
+  "name": "peekymac",
+  "description": "Ask Claude about your AI limits, coding agent sessions, Mac security and more, read locally from the PeekyMac app on your Mac.",
+  "version": "1.1.0",
+  "author": {
+    "name": "League Softwares",
+    "url": "https://peekymac.app"
+  },
+  "homepage": "https://peekymac.app/help/ai-agents#agents-claude-extension",
+  "repository": "https://github.com/prablabs/peekymac-claude",
+  "license": "MIT",
+  "keywords": [
+    "claude code",
+    "codex",
+    "usage limits",
+    "sessions",
+    "mac",
+    "security"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}
