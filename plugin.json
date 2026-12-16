@@ -5,7 +5,7 @@
   "description": "Ask about your AI limits, coding agent sessions, Mac security and more, read locally from the PeekyMac app on your Mac.",
   "author": {
     "name": "League Softwares",
-    "url": "https://peekymac.app"
+    "url": "https://www.leaguesoftwares.com"
   },
   "homepage": "https://peekymac.app/help/ai-agents#agents-claude-extension",
   "repository": "https://github.com/prablabs/peekymac-claude",
