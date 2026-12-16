@@ -7,7 +7,7 @@
     "url": "https://www.leaguesoftwares.com"
   },
   "homepage": "https://peekymac.app/help/ai-agents#agents-claude-extension",
-  "repository": "https://github.com/prablabs/peekymac-claude",
+  "repository": "https://github.com/prablabs/peekymac-plugin",
   "license": "MIT",
   "keywords": [
     "claude code",

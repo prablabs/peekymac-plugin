@@ -1,4 +1,6 @@
-# PeekyMac for Claude and Codex
+# PeekyMac plugin for Claude and Codex
+
+This repository was called `peekymac-claude`. Old links and installs keep working; the plugin and marketplace names are unchanged.
 
 Ask Claude or Codex about your AI limits, your coding agent sessions, your Mac's security and more. This plugin gives Claude or Codex a small, local, read-only MCP server that reads what the [PeekyMac](https://peekymac.app) menu bar app already shows on your Mac.
 
@@ -17,7 +19,7 @@ Try asking: "How much of my Claude Code limit is left?", "Is any session waiting
 ## Install
 
 1. Install PeekyMac 3.0.12 or later from https://peekymac.app (or `brew install --cask prablabs/tap/peekymac`) and keep it running.
-2. In Claude Code: `/plugin marketplace add prablabs/peekymac-claude`, then `/plugin install peekymac@peekymac-claude`.
+2. In Claude Code: `/plugin marketplace add prablabs/peekymac-plugin`, then `/plugin install peekymac@peekymac-claude`.
 
 For Claude Desktop, download the extension from https://peekymac.app/help/ai-agents#agents-claude-extension and open it.
 
@@ -26,7 +28,7 @@ For Claude Desktop, download the extension from https://peekymac.app/help/ai-age
 In the Codex CLI or the ChatGPT desktop app:
 
 ```sh
-codex plugin marketplace add prablabs/peekymac-claude
+codex plugin marketplace add prablabs/peekymac-plugin
 codex plugin add peekymac@peekymac
 ```
 
@@ -37,10 +39,10 @@ The Codex IDE extension does not load plugins. Add the server to `~/.codex/confi
 ```toml
 [mcp_servers.peekymac]
 command = "node"
-args = ["/path/to/peekymac-claude/server/index.js"]
+args = ["/path/to/peekymac-plugin/server/index.js"]
 ```
 
-or run `codex mcp add peekymac -- node /path/to/peekymac-claude/server/index.js`.
+or run `codex mcp add peekymac -- node /path/to/peekymac-plugin/server/index.js`.
 
 ## Privacy
 
