@@ -20,5 +20,9 @@
   "icon": ".claude-plugin/icon.png",
   "network": {
     "hosts": []
-  }
+  },
+  "documentationUrl": "https://peekymac.app/help/ai-agents#agents-claude-extension",
+  "supportUrl": "https://peekymac.app/help",
+  "privacyPolicyUrl": "https://peekymac.app/privacy",
+  "termsOfServiceUrl": "https://peekymac.app/terms"
 }
